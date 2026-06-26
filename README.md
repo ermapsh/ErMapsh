@@ -15,11 +15,11 @@ I'm a Fullstack, Android, IOS developer...
 
 
 
-👩‍💻 I'm currently working on MERN
+👩‍💻 I'm currently working on Springboot
 
 🧠 I'm currently learning Java
 
-💬 Ask me about C, C++, Py, JS, React Native, MERN, MEAN, DSA, Git.
+💬 Ask me about C, C++, Py, JS, React Native, DSA, Git.
 
 📫 How to reach me <a href="mailto:maheshmestri73@gmail.com" target="_blank">maheshmestri73@gmail.com</a>
 
