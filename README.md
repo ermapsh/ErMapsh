@@ -1,96 +1,141 @@
-# Hey there! 👋 I'm Mahesh Mestri (ErMapsh)
+ 
+<div align="center">
 
-### Software Engineer | React Native | Java | Spring Boot
+# Hey there, I'm Mahesh Mestri 👋
 
-I'm a Software Engineer with **3.7+ years of experience** building mobile and full-stack applications across Android, iOS, and web platforms.
+### Software Engineer | React Native | Java & Spring Boot
 
-My primary expertise is in **React Native and TypeScript**, with hands-on experience building production-ready applications, integrating APIs, developing native modules, and optimizing application performance.
+Building meaningful digital experiences — from mobile applications to scalable backend systems.
 
-Currently, I'm expanding my backend engineering skills with **Java, Spring Boot, and Microservices**, focusing on building scalable, reliable, and maintainable backend systems.
+<a href="https://ermapsh.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/ermapsh/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:maheshmestri73@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-I enjoy understanding how things work under the hood, solving engineering problems, and turning ideas into real-world products.
+<img src="https://komarev.com/ghpvc/?username=ermapsh&style=flat-square&color=blueviolet" alt="Profile views" />
 
----
-
-### 🚀 What I'm Working On
-
-- 🔭 Building a **Payment Gateway System** using Java, Spring Boot, Microservices, Kafka, and Redis.
-- 🌱 Deepening my knowledge of Java, Spring Boot, System Design, and distributed systems.
-- 📱 Exploring mobile and backend architecture to build end-to-end applications.
-- ⚙️ Learning about API security, caching, asynchronous processing, and system scalability.
-- 💡 Always experimenting with new technologies and improving my engineering skills.
-
-### 💻 Tech Stack
-
-**Languages**
-- JavaScript (ES6+), TypeScript, Java, Kotlin
-
-**Mobile & Frontend**
-- React Native (CLI), React.js, Android, iOS
-- Redux Toolkit, React Navigation
-- HTML5, CSS3
-
-**Backend Development**
-- Java, Spring Boot
-- Spring Data JPA, Hibernate
-- REST APIs, Microservices
-- Node.js, Express.js
-
-**Databases & Messaging**
-- PostgreSQL, MySQL, MongoDB
-- Redis, Apache Kafka
-
-**Tools & Platforms**
-- Git, GitHub, Postman
-- Android Studio, Xcode, IntelliJ IDEA
-- Linux
-
-### 🧠 Areas of Interest
-
-- Full-Stack Application Development
-- Mobile Application Architecture
-- Backend Engineering
-- Microservices & Distributed Systems
-- System Design
-- Performance Optimization
-- FinTech & Payment Systems
+</div>
 
 ---
 
-### 🛠️ Featured Projects
+## 🚀 About Me
 
-**Payment Gateway System**
-- A microservices-based payment gateway architecture.
-- Exploring payment processing, API key authentication, idempotency, Redis caching, Kafka, and transactional outbox patterns.
+I'm a Software Engineer with **3.7+ years of experience** building cross-platform mobile and web applications.
 
-**Notifier**
-- A reminder and notification application.
-- React Native, Spring Boot, PostgreSQL, Firebase Cloud Messaging, and transactional outbox.
+- 📱 Experienced in developing production-ready applications using **React Native, React, and TypeScript**.
+- ⚙️ Exploring backend engineering with **Java, Spring Boot, and Microservices**.
+- 💳 Building a payment gateway system to understand real-world distributed systems and payment workflows.
+- 🔔 Developing notification systems with scheduled reminders and push notifications.
+- 🧠 Interested in system design, clean architecture, performance optimization, and scalable applications.
+- 🌱 Always learning, building, and improving.
 
----
-
-### 🤝 Connect With Me
-
-- 🌐 Portfolio: https://ermapsh.vercel.app/
-- 💼 LinkedIn: https://www.linkedin.com/in/ermapsh/
-- 🐙 GitHub: https://github.com/ermapsh
-- 🐦 Twitter/X: https://twitter.com/ErMapsh
-- 📧 Email: maheshmestri73@gmail.com
+**My current focus:** Combining strong mobile engineering skills with backend and distributed systems knowledge.
 
 ---
 
-### 📊 GitHub Stats
+## 🛠️ Tech Stack
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ermapsh&show_icons=true&theme=tokyonight&hide_border=true)
+### Frontend & Mobile Development
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ermapsh&theme=tokyonight&hide_border=true)
+<p>
+<img src="https://skillicons.dev/icons?i=react,reactnative,ts,js,android,kotlin,swift,redux" />
+</p>
+
+### Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,express" />
+</p>
+
+### Databases & Messaging
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka" />
+</p>
+
+### Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,postman,docker,idea,linux" />
+</p>
 
 ---
 
-### ⚡ A Little More About Me
+## 💻 Featured Projects
 
-Beyond programming, I enjoy music, photography, exploring new places, and learning new things.
+### 💳 Razorpay — Payment Gateway System
 
-**I believe good engineers don't just write code — they understand the problems they're solving.**
+A microservices-based payment gateway project focused on understanding payment processing and distributed system design.
 
-Thanks for stopping by! 😈
+**Tech:** Java · Spring Boot · PostgreSQL · Redis · Kafka
+
+- Payment processing and gateway adapter architecture
+- API key authentication and rate limiting
+- Idempotency and secure payment workflows
+- Transactional Outbox and event-driven communication
+- Webhook retries and failure handling
+
+[![GitHub](https://img.shields.io/badge/View%20Project-GitHub-black?style=for-the-badge&logo=github)](https://github.com/ermapsh/razorpay-sp)
+
+### 🔔 Notifier — Smart Reminder Application
+
+A full-stack reminder application with scheduled notifications and push notification support.
+
+**Tech:** React Native · TypeScript · Spring Boot · PostgreSQL · Firebase
+
+- Create and manage recurring reminders
+- Generate scheduled reminder occurrences
+- Push notifications using Firebase Cloud Messaging
+- Backend scheduling and transactional event handling
+
+[![GitHub](https://img.shields.io/badge/View%20Project-GitHub-black?style=for-the-badge&logo=github)](https://github.com/mahesh-mestri/notifier)
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ermapsh&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ermapsh&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="80%" src="https://streak-stats.demolab.com?user=ermapsh&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 Contribution Journey
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/ermapsh/ermapsh/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+</div>
+
+---
+
+## 🎯 Beyond Coding
+
+When I'm not coding, you'll probably find me:
+
+- 🎵 Exploring music and singing
+- 📸 Capturing moments through photography
+- 🚗 Going on road trips and exploring new places
+- 🌍 Learning new things and experiencing new adventures
+
+---
+
+<div align="center">
+
+### 💬 Let's Connect & Build Something Great!
+
+**"Stay curious. Keep building. Never stop learning."**
+
+<a href="https://github.com/ermapsh">
+<img src="https://img.shields.io/badge/GitHub-ermapsh-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/ermapsh/">
+<img src="https://img.shields.io/badge/LinkedIn-Mahesh%20Mestri-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+</div>
