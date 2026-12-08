@@ -19,7 +19,7 @@
 │  NAME         : Mahesh Mestri                                │
 │  DESIGNATION  : Software Engineer                            │
 │  EXPERIENCE   : 3.7+ Years                                   │
-│  SPECIALIZATION: Mobile & Full Stack Development             │
+│  SPECIALIZATION : Mobile, Web & Full Stack Development       │
 │  PRIMARY STACK: React Native | React | TypeScript            │
 │  BACKEND      : Java | Spring Boot | Microservices           │
 │  FOCUS        : Scalable & Reliable Software Systems         │
