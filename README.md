@@ -102,11 +102,11 @@ A full-stack reminder application supporting recurring schedules and automated p
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ermapsh&show_icons=true&hide_border=true&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=00FF41&rank_icon=github" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=00FF41&center=true&vCenter=true&width=500&lines=%3E+INITIALIZING+GITHUB+ANALYTICS...;%3E+FETCHING+CONTRIBUTION+DATA...;%3E+SYSTEM+STATISTICS+LOADED_" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ermapsh&layout=compact&hide_border=true&bg_color=000000&title_color=00FF41&text_color=00FF41" />
+<img src="https://github-readme-stats.vercel.app/api?username=ermapsh&show_icons=true&hide_border=true&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=00FF41&rank_icon=github" />
 
-<br/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ermapsh&layout=compact&hide_border=true&bg_color=000000&title_color=00FF41&text_color=00FF41" />
 
 <img width="85%" src="https://streak-stats.demolab.com?user=ermapsh&hide_border=true&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&dates=008F11&currStreakNum=00FF41&sideNums=00FF41" />
 
