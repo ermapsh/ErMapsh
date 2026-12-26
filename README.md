@@ -47,7 +47,7 @@ Software Engineer with **3.7+ years of experience** developing production-grade 
 **BACKEND ENGINEERING**
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,express&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,spring,express&theme=dark" />
 </p>
 
 **DATABASES & MESSAGE BROKERS**
